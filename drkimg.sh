@@ -5,7 +5,7 @@ source /venv/main/bin/activate
 WORKSPACE=${WORKSPACE:-/workspace}
 COMFYUI_DIR="${WORKSPACE}/ComfyUI"
 
-echo "=== ComfyUI запускает ( x-mode) ==="
+echo "=== ComfyUI запускает ( DARKIMG) ==="
 
 APT_PACKAGES=()           # если нужно — добавь sudo apt install ...
 PIP_PACKAGES=()           # глобальные pip пакеты, если сверх requirements
@@ -40,7 +40,7 @@ CLIP_MODELS=(
 )
 
 CKPT_MODELS=(
-    "https://huggingface.co/cyberdelia/CyberRealisticPony/resolve/main/CyberRealisticPony_V15.0_FP32.safetensors"
+    "https://huggingface.co/dedsmetana/GonzaLomoXLFluxPony/resolve/main/gonzalomoXLFluxPony_v60PhotoXLDMD.safetensors"
 )
 
 FUN_MODELS=(
@@ -143,9 +143,9 @@ UPSCALER_MODELS=(
 function provisioning_start() {
     echo ""
     echo "##############################################"
-    echo "# ебашим жоска и мрачно                      #"
-    echo "# gazik X-MODE setup 2025-2026               #"
-    echo "# бабки бабки                                #"
+    echo "# START                     #"
+    echo "# DARKIMG               #"
+    echo "# WORK                                #"
     echo "##############################################"
     echo ""
 
@@ -268,6 +268,6 @@ if [[ ! -f /.noprovisioning ]]; then
 fi
 
 # Запуск ComfyUI
-echo "=== Газик запускает ComfyUI ==="
+echo "=== OFMHUB ==="
 cd "${COMFYUI_DIR}"
 python main.py --listen 0.0.0.0 --port 8188
