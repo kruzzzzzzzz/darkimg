@@ -32,6 +32,8 @@ NODES=(
     "https://github.com/plugcrypt/CRT-Nodes"
     "https://github.com/EllangoK/ComfyUI-post-processing-nodes"
     "https://github.com/Fannovel16/comfyui_controlnet_aux"
+    "https://github.com/erosDiffusion/ComfyUI-EulerDiscreteScheduler.git"
+    "https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes.git"
 )
 
 # ЗАГРУЗКА ФАЙЛОВ НУЖНЫХ
